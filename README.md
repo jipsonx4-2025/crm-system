@@ -80,7 +80,7 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 
 ```bash
 # Clone repository
-git clone <your-repo-url>
+git clone https://github.com/jipsonx4-2025/crm-system
 cd crm-system
 
 # Install dependencies
